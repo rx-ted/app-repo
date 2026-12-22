@@ -45,7 +45,7 @@
     "@libsql/client": "^0.17.4",
     "@rx-ted/packages-core": "workspace:^",
     "drizzle-orm": "^0.45.2",
-    "mysql2": "^3.22.4",
+    "mysql2": "^3.25.0",
     "zod": "^4.6.6"
   },
   "peerDependencies": {
